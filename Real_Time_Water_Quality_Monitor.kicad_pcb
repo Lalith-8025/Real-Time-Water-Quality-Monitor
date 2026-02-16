@@ -7,6 +7,13 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Real-Time Water Quality Monitor")
+		(date "2026-02-16")
+		(rev "V1.0")
+		(comment 1 "Designed by : LALITH KISHORE A J")
+		(comment 2 "ESP32-Based IoT System")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
